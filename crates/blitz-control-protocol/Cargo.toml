@@ -95,8 +95,8 @@ keyboard-types = { version = "0.7", optional = true }
 # needed. It draws the same scene through the same `blitz-paint` entry point
 # the window uses, so what it returns is the real frame rather than a second
 # opinion about it.
-anyrender = { package = "ps-anyrender", version = "^0.13", optional = true }
-anyrender_vello_cpu = { package = "ps-anyrender-vello-cpu", version = "^0.17", optional = true }
+anyrender = { package = "ps-anyrender", version = ">=0.14, <1", optional = true }
+anyrender_vello_cpu = { package = "ps-anyrender-vello-cpu", version = ">=0.18, <1", optional = true }
 blitz-paint = { package = "ps-blitz-paint", version = "^0.7.0", optional = true }
 blitz-shell = { package = "ps-blitz-shell", version = "^0.7.0", default-features = false, optional = true }
 # The shell's typed diagnostic queue needs this API floor, including when
